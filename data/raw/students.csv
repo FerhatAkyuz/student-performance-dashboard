@@ -1,0 +1,601 @@
+ogrenci_id,ad_soyad,bolum,sinif,vize,final,devamsizlik,genel_not
+202301001,Emir Kaya,Bilgisayar Mühendisliği,4,53,62,6,58.4
+202301002,Melis Çelik,Bilgisayar Mühendisliği,4,60,68,2,64.8
+202301003,Emre Çelik,Bilgisayar Mühendisliği,4,59,69,4,65.0
+202301004,Furkan Şahin,Bilgisayar Mühendisliği,4,30,0,10,12.0
+202301005,Seda Bozkurt,Bilgisayar Mühendisliği,4,84,85,2,84.6
+202301006,Oğuz Erdoğan,Bilgisayar Mühendisliği,4,97,90,1,92.8
+202301007,Arda Kurt,Bilgisayar Mühendisliği,4,82,76,0,78.4
+202301008,Cem Ünal,Bilgisayar Mühendisliği,4,65,50,8,56.0
+202301009,Selin Özdemir,Bilgisayar Mühendisliği,4,38,47,6,43.4
+202301010,Sena Çelik,Bilgisayar Mühendisliği,4,54,42,6,46.8
+202301011,Selin Taş,Bilgisayar Mühendisliği,4,56,56,4,56.0
+202301012,Furkan Avcı,Bilgisayar Mühendisliği,4,71,77,4,74.6
+202301013,İbrahim Taş,Bilgisayar Mühendisliği,4,57,88,6,75.6
+202301014,Ali Bozkurt,Bilgisayar Mühendisliği,4,73,70,3,71.2
+202301015,Ebru Taş,Bilgisayar Mühendisliği,4,75,52,4,61.2
+202301016,Efe Uçar,Bilgisayar Mühendisliği,4,57,54,7,55.2
+202301017,Esra Yıldız,Bilgisayar Mühendisliği,4,85,78,1,80.8
+202301018,Mustafa Taş,Bilgisayar Mühendisliği,4,28,45,9,38.2
+202301019,Berk Çelik,Bilgisayar Mühendisliği,4,41,57,15,50.6
+202301020,Ceren Güler,Bilgisayar Mühendisliği,4,32,27,14,29.0
+202301021,Fatma Erdem,Bilgisayar Mühendisliği,4,74,79,5,77.0
+202301022,Ceren Erdoğan,Bilgisayar Mühendisliği,4,79,81,2,80.2
+202301023,Oğuz Aydın,Bilgisayar Mühendisliği,4,98,90,1,93.2
+202301024,Ece Uçar,Bilgisayar Mühendisliği,4,74,68,4,70.4
+202302001,Selin Bayram,Elektrik-Elektronik Mühendisliği,4,51,48,7,49.2
+202302002,Eren Öztürk,Elektrik-Elektronik Mühendisliği,4,73,56,4,62.8
+202302003,Gamze Aslan,Elektrik-Elektronik Mühendisliği,4,66,63,4,64.2
+202302004,Ceren Aksoy,Elektrik-Elektronik Mühendisliği,4,77,75,3,75.8
+202302005,Efe Güler,Elektrik-Elektronik Mühendisliği,4,4,12,16,8.8
+202302006,Mert Çetin,Elektrik-Elektronik Mühendisliği,4,64,52,7,56.8
+202302007,Seda Sarı,Elektrik-Elektronik Mühendisliği,4,46,58,5,53.2
+202302008,Can Kurt,Elektrik-Elektronik Mühendisliği,4,56,77,5,68.6
+202302009,Hande Aksoy,Elektrik-Elektronik Mühendisliği,4,75,69,2,71.4
+202302010,Yusuf Keskin,Elektrik-Elektronik Mühendisliği,4,68,59,6,62.6
+202302011,İbrahim Tekin,Elektrik-Elektronik Mühendisliği,4,39,77,9,61.8
+202302012,Eren Akın,Elektrik-Elektronik Mühendisliği,4,41,45,11,43.4
+202302013,Ebru Arslan,Elektrik-Elektronik Mühendisliği,4,45,30,5,36.0
+202302014,Buse Korkmaz,Elektrik-Elektronik Mühendisliği,4,49,62,5,56.8
+202302015,Gizem Bozkurt,Elektrik-Elektronik Mühendisliği,4,78,76,3,76.8
+202302016,Tolga Kaplan,Elektrik-Elektronik Mühendisliği,4,73,68,0,70.0
+202302017,Can Çetin,Elektrik-Elektronik Mühendisliği,4,20,40,8,32.0
+202302018,Emre Avcı,Elektrik-Elektronik Mühendisliği,4,51,48,7,49.2
+202302019,Seda Doğan,Elektrik-Elektronik Mühendisliği,4,76,84,2,80.8
+202302020,Emir Kaplan,Elektrik-Elektronik Mühendisliği,4,38,43,13,41.0
+202302021,Ömer Akın,Elektrik-Elektronik Mühendisliği,4,71,75,3,73.4
+202302022,Nazlı Kılıç,Elektrik-Elektronik Mühendisliği,4,35,34,10,34.4
+202302023,Şeyma Kara,Elektrik-Elektronik Mühendisliği,4,79,76,5,77.2
+202302024,Mehmet Yıldız,Elektrik-Elektronik Mühendisliği,4,81,72,2,75.6
+202302025,Eylül Turan,Elektrik-Elektronik Mühendisliği,4,78,79,1,78.6
+202302026,Melis Aydın,Elektrik-Elektronik Mühendisliği,4,66,64,3,64.8
+202303001,Hasan Özkan,Endüstri Mühendisliği,4,52,69,3,62.2
+202303002,Eylül Korkmaz,Endüstri Mühendisliği,4,56,60,2,58.4
+202303003,Efe Koç,Endüstri Mühendisliği,4,61,70,5,66.4
+202303004,Nazlı Aslan,Endüstri Mühendisliği,4,34,42,8,38.8
+202303005,Cem Aksoy,Endüstri Mühendisliği,4,75,69,2,71.4
+202303006,Şeyma Kara,Endüstri Mühendisliği,4,69,68,7,68.4
+202303007,Merve Avcı,Endüstri Mühendisliği,4,70,76,4,73.6
+202303008,Cem Kaplan,Endüstri Mühendisliği,4,37,30,19,32.8
+202303009,Emre Güler,Endüstri Mühendisliği,4,51,63,7,58.2
+202303010,Pelin Aydın,Endüstri Mühendisliği,4,76,73,3,74.2
+202303011,Ece Erdem,Endüstri Mühendisliği,4,92,47,1,65.0
+202303012,Mehmet Polat,Endüstri Mühendisliği,4,56,88,3,75.2
+202303013,Baran Öztürk,Endüstri Mühendisliği,4,70,75,3,73.0
+202303014,Serkan Erdoğan,Endüstri Mühendisliği,4,34,37,2,35.8
+202303015,Buse Özdemir,Endüstri Mühendisliği,4,76,91,3,85.0
+202303016,Zeynep Korkmaz,Endüstri Mühendisliği,4,68,96,5,84.8
+202303017,Eren Taş,Endüstri Mühendisliği,4,92,83,2,86.6
+202303018,Zeynep Kılıç,Endüstri Mühendisliği,4,78,83,5,81.0
+202303019,Umut Keskin,Endüstri Mühendisliği,4,56,42,2,47.6
+202303020,Esra Akın,Endüstri Mühendisliği,4,77,75,4,75.8
+202303021,Emre Kurt,Endüstri Mühendisliği,4,89,87,5,87.8
+202304001,Tolga Güneş,İşletme,4,100,100,3,100.0
+202304002,Ömer Demir,İşletme,4,88,84,3,85.6
+202304003,Hüseyin Yıldız,İşletme,4,61,67,1,64.6
+202304004,Arda Çelik,İşletme,4,26,43,15,36.2
+202304005,Ceren Yıldırım,İşletme,4,79,53,2,63.4
+202304006,Onur Ünal,İşletme,4,68,0,5,27.2
+202304007,Gamze Yılmaz,İşletme,4,74,0,3,29.6
+202304008,Can Erdem,İşletme,4,91,69,3,77.8
+202304009,Ayşe Özkan,İşletme,4,80,90,6,86.0
+202304010,Merve Özkan,İşletme,4,85,93,3,89.8
+202304011,Merve Avcı,İşletme,4,64,69,4,67.0
+202304012,Pelin Şimşek,İşletme,4,79,96,1,89.2
+202304013,Cem Kılıç,İşletme,4,50,62,7,57.2
+202304014,Ayşe Avcı,İşletme,4,79,48,3,60.4
+202304015,Emre Akın,İşletme,4,65,88,2,78.8
+202304016,Seda Sarı,İşletme,4,62,62,7,62.0
+202304017,Efe Aydın,İşletme,4,89,94,1,92.0
+202304018,Hasan Yıldırım,İşletme,4,64,91,8,80.2
+202304019,Esra Erdem,İşletme,4,78,64,4,69.6
+202304020,Can Tekin,İşletme,4,59,57,4,57.8
+202304021,Tolga Avcı,İşletme,4,83,80,2,81.2
+202304022,Arda Sarı,İşletme,4,100,98,1,98.8
+202304023,Yusuf Demir,İşletme,4,69,89,2,81.0
+202304024,Pelin Bozkurt,İşletme,4,28,38,14,34.0
+202304025,Emir Turan,İşletme,4,79,74,2,76.0
+202305001,Ceren Bulut,Psikoloji,4,56,57,9,56.6
+202305002,Can Kara,Psikoloji,4,65,57,4,60.2
+202305003,Nazlı Yıldırım,Psikoloji,4,65,66,7,65.6
+202305004,Tolga Aydın,Psikoloji,4,44,51,7,48.2
+202305005,Cem Kılıç,Psikoloji,4,65,64,3,64.4
+202305006,Tolga Arslan,Psikoloji,4,62,63,4,62.6
+202305007,Umut Kurt,Psikoloji,4,70,81,2,76.6
+202305008,Ömer Kaplan,Psikoloji,4,68,82,4,76.4
+202305009,Fatma Uçar,Psikoloji,4,50,39,7,43.4
+202305010,Ceren Avcı,Psikoloji,4,76,63,7,68.2
+202305011,Baran Polat,Psikoloji,4,88,62,0,72.4
+202305012,Elif Kaya,Psikoloji,4,51,60,1,56.4
+202305013,Melis Şahin,Psikoloji,4,66,68,3,67.2
+202305014,Merve Güneş,Psikoloji,4,72,73,0,72.6
+202305015,Hande Turan,Psikoloji,4,74,83,4,79.4
+202305016,Furkan Bulut,Psikoloji,4,69,74,2,72.0
+202305017,Duygu Bozkurt,Psikoloji,4,34,48,7,42.4
+202305018,Arda Kaya,Psikoloji,4,59,96,6,81.2
+202305019,Onur Aydın,Psikoloji,4,57,64,7,61.2
+202305020,Ali Bayram,Psikoloji,4,73,67,2,69.4
+202306001,Baran Bozkurt,İktisat,4,68,58,5,62.0
+202306002,Büşra Akın,İktisat,4,98,100,0,99.2
+202306003,Ömer Aksoy,İktisat,4,60,0,8,24.0
+202306004,Selin Kara,İktisat,4,48,59,9,54.6
+202306005,Fatma Arslan,İktisat,4,76,88,2,83.2
+202306006,Ayşe Şimşek,İktisat,4,46,43,9,44.2
+202306007,Eren Taş,İktisat,4,57,26,10,38.4
+202306008,Umut Kaya,İktisat,4,56,56,6,56.0
+202306009,Burak Güneş,İktisat,4,72,67,3,69.0
+202306010,Emir Keskin,İktisat,4,94,79,4,85.0
+202306011,Seda Taş,İktisat,4,100,82,1,89.2
+202306012,Mert Özdemir,İktisat,4,28,37,6,33.4
+202306013,Can Kılıç,İktisat,4,73,74,8,73.6
+202306014,Seda Sarı,İktisat,4,97,100,0,98.8
+202306015,Efe Yıldırım,İktisat,4,61,48,17,53.2
+202306016,Merve Kara,İktisat,4,49,55,4,52.6
+202306017,Ceren Aydın,İktisat,4,89,99,1,95.0
+202306018,Baran Çetin,İktisat,4,79,75,2,76.6
+202306019,Tolga Kaplan,İktisat,4,57,66,4,62.4
+202401001,Seda Arslan,Bilgisayar Mühendisliği,3,33,69,4,54.6
+202401002,Arda Aydın,Bilgisayar Mühendisliği,3,72,57,2,63.0
+202401003,Defne Erdoğan,Bilgisayar Mühendisliği,3,53,60,6,57.2
+202401004,Ömer Yıldız,Bilgisayar Mühendisliği,3,54,64,2,60.0
+202401005,Yusuf Sarı,Bilgisayar Mühendisliği,3,54,69,4,63.0
+202401006,Mert Özkan,Bilgisayar Mühendisliği,3,8,17,23,13.4
+202401007,Oğuz Yıldırım,Bilgisayar Mühendisliği,3,63,76,4,70.8
+202401008,Ayşe Güler,Bilgisayar Mühendisliği,3,56,49,5,51.8
+202401009,İbrahim Uçar,Bilgisayar Mühendisliği,3,72,49,11,58.2
+202401010,Esra Kaya,Bilgisayar Mühendisliği,3,47,64,9,57.2
+202401011,Pelin Erdem,Bilgisayar Mühendisliği,3,47,47,5,47.0
+202401012,Ebru Erdem,Bilgisayar Mühendisliği,3,58,72,9,66.4
+202401013,Seda Ünal,Bilgisayar Mühendisliği,3,60,72,4,67.2
+202401014,Yağmur Güneş,Bilgisayar Mühendisliği,3,42,49,6,46.2
+202401015,Onur Kılıç,Bilgisayar Mühendisliği,3,61,77,8,70.6
+202401016,Deniz Kaplan,Bilgisayar Mühendisliği,3,56,55,8,55.4
+202401017,İbrahim Şahin,Bilgisayar Mühendisliği,3,52,77,11,67.0
+202401018,Deniz Sarı,Bilgisayar Mühendisliği,3,49,32,6,38.8
+202401019,Serkan Korkmaz,Bilgisayar Mühendisliği,3,43,46,3,44.8
+202401020,Esra Kılıç,Bilgisayar Mühendisliği,3,54,69,3,63.0
+202401021,Derya Sarı,Bilgisayar Mühendisliği,3,17,9,20,12.2
+202401022,Gamze Demir,Bilgisayar Mühendisliği,3,60,42,8,49.2
+202401023,Mert Şimşek,Bilgisayar Mühendisliği,3,53,68,10,62.0
+202401024,Burak Demir,Bilgisayar Mühendisliği,3,86,61,0,71.0
+202401025,Derya Özdemir,Bilgisayar Mühendisliği,3,72,69,8,70.2
+202401026,Hande Demir,Bilgisayar Mühendisliği,3,42,0,5,16.8
+202401027,Ahmet Kurt,Bilgisayar Mühendisliği,3,79,75,1,76.6
+202401028,İrem Yılmaz,Bilgisayar Mühendisliği,3,37,44,4,41.2
+202401029,Zehra Polat,Bilgisayar Mühendisliği,3,69,77,3,73.8
+202401030,Cem Öztürk,Bilgisayar Mühendisliği,3,56,59,10,57.8
+202401031,Can Koç,Bilgisayar Mühendisliği,3,50,67,4,60.2
+202401032,Gamze Şahin,Bilgisayar Mühendisliği,3,68,52,4,58.4
+202401033,Emre Aydın,Bilgisayar Mühendisliği,3,67,43,4,52.6
+202401034,Gizem Arslan,Bilgisayar Mühendisliği,3,85,78,0,80.8
+202401035,Ayşe Koç,Bilgisayar Mühendisliği,3,83,100,2,93.2
+202401036,Pelin Keskin,Bilgisayar Mühendisliği,3,55,49,4,51.4
+202401037,Esra Bayram,Bilgisayar Mühendisliği,3,46,60,8,54.4
+202401038,Yağmur Şahin,Bilgisayar Mühendisliği,3,53,64,7,59.6
+202402001,Emre Polat,Elektrik-Elektronik Mühendisliği,3,44,29,9,35.0
+202402002,Fatma Öztürk,Elektrik-Elektronik Mühendisliği,3,54,60,2,57.6
+202402003,Pelin Aksoy,Elektrik-Elektronik Mühendisliği,3,63,65,1,64.2
+202402004,Fatma Şahin,Elektrik-Elektronik Mühendisliği,3,68,61,1,63.8
+202402005,İbrahim Ünal,Elektrik-Elektronik Mühendisliği,3,82,84,1,83.2
+202402006,Deniz Koç,Elektrik-Elektronik Mühendisliği,3,72,92,0,84.0
+202402007,Yusuf Bayram,Elektrik-Elektronik Mühendisliği,3,34,61,3,50.2
+202402008,Baran Kaya,Elektrik-Elektronik Mühendisliği,3,31,35,10,33.4
+202402009,Derya Kara,Elektrik-Elektronik Mühendisliği,3,73,95,1,86.2
+202402010,Berk Öztürk,Elektrik-Elektronik Mühendisliği,3,56,91,3,77.0
+202402011,Deniz Akın,Elektrik-Elektronik Mühendisliği,3,35,42,9,39.2
+202402012,Baran Arslan,Elektrik-Elektronik Mühendisliği,3,85,54,0,66.4
+202402013,Can Aydın,Elektrik-Elektronik Mühendisliği,3,71,65,2,67.4
+202402014,İrem Polat,Elektrik-Elektronik Mühendisliği,3,81,77,4,78.6
+202402015,Sena Yıldırım,Elektrik-Elektronik Mühendisliği,3,89,96,1,93.2
+202403001,Hande Güneş,Endüstri Mühendisliği,3,61,47,8,52.6
+202403002,İbrahim Koç,Endüstri Mühendisliği,3,37,23,10,28.6
+202403003,Ece Erdem,Endüstri Mühendisliği,3,59,60,4,59.6
+202403004,Eylül Kara,Endüstri Mühendisliği,3,55,59,8,57.4
+202403005,Tolga Tekin,Endüstri Mühendisliği,3,35,23,14,27.8
+202403006,Emre Koç,Endüstri Mühendisliği,3,54,53,7,53.4
+202403007,Ayşe Sarı,Endüstri Mühendisliği,3,51,76,4,66.0
+202403008,Merve Ünal,Endüstri Mühendisliği,3,79,84,2,82.0
+202403009,Melis Şimşek,Endüstri Mühendisliği,3,80,87,2,84.2
+202403010,Sena Aydın,Endüstri Mühendisliği,3,77,89,2,84.2
+202403011,Kerem Erdoğan,Endüstri Mühendisliği,3,51,41,10,45.0
+202403012,Yusuf Polat,Endüstri Mühendisliği,3,61,83,3,74.2
+202403013,Tolga Yıldız,Endüstri Mühendisliği,3,50,57,1,54.2
+202403014,Hasan Bulut,Endüstri Mühendisliği,3,97,76,0,84.4
+202403015,Simge Özdemir,Endüstri Mühendisliği,3,34,52,10,44.8
+202403016,Oğuz Polat,Endüstri Mühendisliği,3,74,78,2,76.4
+202403017,Yusuf Tekin,Endüstri Mühendisliği,3,66,52,2,57.6
+202403018,İrem Uçar,Endüstri Mühendisliği,3,58,68,6,64.0
+202403019,Kaan Polat,Endüstri Mühendisliği,3,77,67,5,71.0
+202403020,Hüseyin Yıldırım,Endüstri Mühendisliği,3,80,82,3,81.2
+202404001,Yusuf Güler,İşletme,3,30,57,14,46.2
+202404002,Can Kılıç,İşletme,3,95,89,5,91.4
+202404003,Selin Akın,İşletme,3,48,37,4,41.4
+202404004,Buse Taş,İşletme,3,71,100,8,88.4
+202404005,Oğuz Yıldırım,İşletme,3,68,57,7,61.4
+202404006,Fatma Polat,İşletme,3,63,61,4,61.8
+202404007,Selin Yıldız,İşletme,3,82,81,1,81.4
+202404008,Eren Öztürk,İşletme,3,96,73,0,82.2
+202404009,Defne Arslan,İşletme,3,28,18,18,22.0
+202404010,Nazlı Avcı,İşletme,3,49,38,10,42.4
+202404011,Burak Kara,İşletme,3,72,75,1,73.8
+202404012,Deniz Avcı,İşletme,3,82,100,1,92.8
+202404013,Kerem Kaya,İşletme,3,61,51,3,55.0
+202404014,Ali Akın,İşletme,3,36,66,5,54.0
+202404015,Eylül Uçar,İşletme,3,65,60,5,62.0
+202404016,Zeynep Arslan,İşletme,3,53,71,2,63.8
+202404017,Pelin Özdemir,İşletme,3,50,57,3,54.2
+202404018,Furkan Doğan,İşletme,3,64,45,2,52.6
+202404019,Onur Bulut,İşletme,3,64,0,4,25.6
+202405001,Umut Yılmaz,Psikoloji,3,78,72,3,74.4
+202405002,Fatma Çetin,Psikoloji,3,92,80,2,84.8
+202405003,Ali Çelik,Psikoloji,3,86,71,3,77.0
+202405004,Gamze Sarı,Psikoloji,3,80,100,1,92.0
+202405005,Buse Güneş,Psikoloji,3,46,48,10,47.2
+202405006,Pelin Kurt,Psikoloji,3,53,0,9,21.2
+202405007,Umut Sarı,Psikoloji,3,49,52,13,50.8
+202405008,Mert Bayram,Psikoloji,3,75,72,5,73.2
+202405009,Ömer Özdemir,Psikoloji,3,76,69,2,71.8
+202405010,Emre Erdoğan,Psikoloji,3,72,0,5,28.8
+202405011,Buse Kurt,Psikoloji,3,45,42,3,43.2
+202405012,Ali Sarı,Psikoloji,3,88,80,3,83.2
+202405013,Emre Koç,Psikoloji,3,84,100,5,93.6
+202405014,İrem Öztürk,Psikoloji,3,54,50,5,51.6
+202405015,Hande Erdem,Psikoloji,3,83,97,2,91.4
+202405016,Arda Özkan,Psikoloji,3,56,62,11,59.6
+202405017,Onur Turan,Psikoloji,3,70,52,8,59.2
+202405018,Hüseyin Bayram,Psikoloji,3,82,58,2,67.6
+202405019,Melis Kaya,Psikoloji,3,71,71,5,71.0
+202405020,Arda Avcı,Psikoloji,3,100,100,2,100.0
+202405021,Hasan Korkmaz,Psikoloji,3,61,74,1,68.8
+202405022,Arda Akın,Psikoloji,3,38,69,9,56.6
+202406001,Fatma Kaya,İktisat,3,54,53,6,53.4
+202406002,İbrahim Bozkurt,İktisat,3,39,53,5,47.4
+202406003,Selim Aslan,İktisat,3,59,50,7,53.6
+202406004,Zehra Keskin,İktisat,3,100,76,3,85.6
+202406005,Eylül Akın,İktisat,3,82,80,3,80.8
+202406006,Tuğba Kara,İktisat,3,61,63,3,62.2
+202406007,Tuğba Aydın,İktisat,3,72,72,3,72.0
+202406008,Hasan Şimşek,İktisat,3,70,61,7,64.6
+202406009,Ayşe Şimşek,İktisat,3,57,68,4,63.6
+202406010,Sena Güler,İktisat,3,69,71,4,70.2
+202406011,Ebru Özdemir,İktisat,3,79,70,5,73.6
+202406012,Berk Özdemir,İktisat,3,65,42,1,51.2
+202406013,Kaan Şimşek,İktisat,3,63,70,8,67.2
+202406014,Hüseyin Özdemir,İktisat,3,53,46,8,48.8
+202406015,Duygu Yılmaz,İktisat,3,81,96,1,90.0
+202406016,Sena Erdem,İktisat,3,78,78,2,78.0
+202501001,Emir Güneş,Bilgisayar Mühendisliği,2,78,0,1,31.2
+202501002,Şeyma Akın,Bilgisayar Mühendisliği,2,16,22,1,19.6
+202501003,Şeyma Sarı,Bilgisayar Mühendisliği,2,64,71,4,68.2
+202501004,Defne Şahin,Bilgisayar Mühendisliği,2,70,56,2,61.6
+202501005,Burak Bayram,Bilgisayar Mühendisliği,2,78,88,0,84.0
+202501006,Selin Keskin,Bilgisayar Mühendisliği,2,37,70,6,56.8
+202501007,Selin Sarı,Bilgisayar Mühendisliği,2,50,56,6,53.6
+202501008,Simge Demir,Bilgisayar Mühendisliği,2,65,54,4,58.4
+202501009,Ali Arslan,Bilgisayar Mühendisliği,2,63,72,2,68.4
+202501010,Kaan Korkmaz,Bilgisayar Mühendisliği,2,70,76,3,73.6
+202501011,Merve Çetin,Bilgisayar Mühendisliği,2,36,45,8,41.4
+202501012,Zeynep Kılıç,Bilgisayar Mühendisliği,2,53,74,2,65.6
+202501013,Buse Çelik,Bilgisayar Mühendisliği,2,100,76,1,85.6
+202501014,Duygu Yıldırım,Bilgisayar Mühendisliği,2,38,29,11,32.6
+202501015,İrem Erdem,Bilgisayar Mühendisliği,2,69,79,0,75.0
+202501016,Baran Erdoğan,Bilgisayar Mühendisliği,2,42,31,7,35.4
+202501017,Ece Sarı,Bilgisayar Mühendisliği,2,67,75,0,71.8
+202501018,Yağmur Bayram,Bilgisayar Mühendisliği,2,61,65,5,63.4
+202501019,Seda Sarı,Bilgisayar Mühendisliği,2,66,62,2,63.6
+202501020,Ceren Koç,Bilgisayar Mühendisliği,2,82,69,1,74.2
+202501021,Büşra Bayram,Bilgisayar Mühendisliği,2,56,61,3,59.0
+202501022,Yusuf Yıldız,Bilgisayar Mühendisliği,2,46,50,6,48.4
+202501023,Deniz Arslan,Bilgisayar Mühendisliği,2,91,94,2,92.8
+202501024,Ömer Bulut,Bilgisayar Mühendisliği,2,66,67,8,66.6
+202501025,Simge Çelik,Bilgisayar Mühendisliği,2,98,96,2,96.8
+202501026,Esra Doğan,Bilgisayar Mühendisliği,2,53,39,7,44.6
+202501027,Esra Korkmaz,Bilgisayar Mühendisliği,2,43,51,3,47.8
+202501028,Hande Bozkurt,Bilgisayar Mühendisliği,2,59,31,7,42.2
+202501029,Nazlı Şahin,Bilgisayar Mühendisliği,2,88,92,2,90.4
+202501030,Burak Bayram,Bilgisayar Mühendisliği,2,38,46,6,42.8
+202501031,Ece Koç,Bilgisayar Mühendisliği,2,59,64,3,62.0
+202501032,Zeynep Korkmaz,Bilgisayar Mühendisliği,2,83,61,8,69.8
+202501033,Esra Şimşek,Bilgisayar Mühendisliği,2,62,61,12,61.4
+202501034,Eren Tekin,Bilgisayar Mühendisliği,2,75,82,1,79.2
+202501035,Onur Aydın,Bilgisayar Mühendisliği,2,93,76,0,82.8
+202501036,Kaan Güler,Bilgisayar Mühendisliği,2,35,37,3,36.2
+202501037,Ali Aslan,Bilgisayar Mühendisliği,2,61,0,7,24.4
+202501038,Hasan Demir,Bilgisayar Mühendisliği,2,16,25,14,21.4
+202501039,Defne Aslan,Bilgisayar Mühendisliği,2,60,56,3,57.6
+202502001,Kerem Korkmaz,Elektrik-Elektronik Mühendisliği,2,61,70,3,66.4
+202502002,Ahmet Aydın,Elektrik-Elektronik Mühendisliği,2,28,43,6,37.0
+202502003,Oğuz Turan,Elektrik-Elektronik Mühendisliği,2,17,32,4,26.0
+202502004,Berk Aydın,Elektrik-Elektronik Mühendisliği,2,45,49,6,47.4
+202502005,Ece Kılıç,Elektrik-Elektronik Mühendisliği,2,28,47,8,39.4
+202502006,Furkan Kaplan,Elektrik-Elektronik Mühendisliği,2,70,57,3,62.2
+202502007,Ebru Bulut,Elektrik-Elektronik Mühendisliği,2,63,0,11,25.2
+202502008,Buse Koç,Elektrik-Elektronik Mühendisliği,2,74,50,4,59.6
+202502009,Duygu Polat,Elektrik-Elektronik Mühendisliği,2,0,0,25,0.0
+202502010,Melis Bozkurt,Elektrik-Elektronik Mühendisliği,2,46,41,5,43.0
+202502011,Umut Yıldırım,Elektrik-Elektronik Mühendisliği,2,77,100,4,90.8
+202502012,Duygu Kurt,Elektrik-Elektronik Mühendisliği,2,58,54,3,55.6
+202502013,Furkan Özdemir,Elektrik-Elektronik Mühendisliği,2,50,72,5,63.2
+202502014,Selin Yıldırım,Elektrik-Elektronik Mühendisliği,2,53,23,8,35.0
+202502015,Merve Şimşek,Elektrik-Elektronik Mühendisliği,2,55,76,5,67.6
+202502016,Can Sarı,Elektrik-Elektronik Mühendisliği,2,37,46,11,42.4
+202502017,Ömer Demir,Elektrik-Elektronik Mühendisliği,2,80,77,3,78.2
+202502018,Hande Aksoy,Elektrik-Elektronik Mühendisliği,2,87,85,5,85.8
+202503001,Onur Koç,Endüstri Mühendisliği,2,40,24,16,30.4
+202503002,Fatma Şimşek,Endüstri Mühendisliği,2,74,71,6,72.2
+202503003,Gamze Güneş,Endüstri Mühendisliği,2,53,50,1,51.2
+202503004,Yusuf Kılıç,Endüstri Mühendisliği,2,45,71,7,60.6
+202503005,Ceren Aksoy,Endüstri Mühendisliği,2,34,35,17,34.6
+202503006,Gizem Bayram,Endüstri Mühendisliği,2,94,67,1,77.8
+202503007,Duygu Çetin,Endüstri Mühendisliği,2,68,85,6,78.2
+202503008,Efe Erdoğan,Endüstri Mühendisliği,2,24,38,8,32.4
+202503009,Şeyma Bulut,Endüstri Mühendisliği,2,57,25,7,37.8
+202503010,Mert Bayram,Endüstri Mühendisliği,2,89,61,7,72.2
+202503011,Esra Demir,Endüstri Mühendisliği,2,100,90,0,94.0
+202503012,Büşra Kurt,Endüstri Mühendisliği,2,35,28,7,30.8
+202503013,Mustafa Tekin,Endüstri Mühendisliği,2,66,62,3,63.6
+202503014,Seda Keskin,Endüstri Mühendisliği,2,70,56,7,61.6
+202503015,Umut Özkan,Endüstri Mühendisliği,2,70,72,2,71.2
+202503016,Hüseyin Bozkurt,Endüstri Mühendisliği,2,46,44,11,44.8
+202503017,Nazlı Bayram,Endüstri Mühendisliği,2,53,76,2,66.8
+202503018,Hande Arslan,Endüstri Mühendisliği,2,62,49,2,54.2
+202503019,Ahmet Turan,Endüstri Mühendisliği,2,38,56,4,48.8
+202503020,Furkan Uçar,Endüstri Mühendisliği,2,78,62,4,68.4
+202503021,Tuğba Erdem,Endüstri Mühendisliği,2,47,65,10,57.8
+202503022,İbrahim Tekin,Endüstri Mühendisliği,2,87,84,1,85.2
+202503023,Deniz Erdoğan,Endüstri Mühendisliği,2,48,35,10,40.2
+202503024,Hande Akın,Endüstri Mühendisliği,2,68,57,3,61.4
+202503025,İbrahim Keskin,Endüstri Mühendisliği,2,17,21,21,19.4
+202503026,Efe Kılıç,Endüstri Mühendisliği,2,83,90,5,87.2
+202504001,Hasan Aksoy,İşletme,2,74,100,0,89.6
+202504002,Gamze Çelik,İşletme,2,77,60,2,66.8
+202504003,Hüseyin Kara,İşletme,2,41,59,13,51.8
+202504004,Nazlı Güneş,İşletme,2,64,69,2,67.0
+202504005,Furkan Şimşek,İşletme,2,79,89,1,85.0
+202504006,Efe Özkan,İşletme,2,73,88,4,82.0
+202504007,İrem Yıldırım,İşletme,2,34,25,9,28.6
+202504008,Derya Kılıç,İşletme,2,65,52,5,57.2
+202504009,Ece Kaya,İşletme,2,55,49,6,51.4
+202504010,Ceren Demir,İşletme,2,52,58,6,55.6
+202504011,Umut Uçar,İşletme,2,66,79,2,73.8
+202504012,Şeyma Kara,İşletme,2,73,67,4,69.4
+202504013,Büşra Şimşek,İşletme,2,81,96,3,90.0
+202504014,Kaan Ünal,İşletme,2,41,51,5,47.0
+202504015,Ebru Korkmaz,İşletme,2,76,56,7,64.0
+202504016,Derya Güneş,İşletme,2,83,68,1,74.0
+202504017,Cem Öztürk,İşletme,2,69,69,4,69.0
+202504018,Umut Yıldız,İşletme,2,55,74,3,66.4
+202504019,Mehmet Erdem,İşletme,2,64,67,4,65.8
+202504020,Fatma Keskin,İşletme,2,86,74,1,78.8
+202504021,Arda Özkan,İşletme,2,65,77,7,72.2
+202504022,Baran Uçar,İşletme,2,67,68,3,67.6
+202504023,Furkan Bozkurt,İşletme,2,53,64,3,59.6
+202504024,Gamze Kurt,İşletme,2,38,50,10,45.2
+202504025,Ayşe Aksoy,İşletme,2,64,68,3,66.4
+202504026,Tuğba Kara,İşletme,2,36,42,8,39.6
+202504027,Kerem Polat,İşletme,2,68,57,6,61.4
+202504028,Yağmur Demir,İşletme,2,83,73,2,77.0
+202504029,Cem Uçar,İşletme,2,62,88,6,77.6
+202504030,Arda Kurt,İşletme,2,47,55,5,51.8
+202505001,Ahmet Güneş,Psikoloji,2,99,97,0,97.8
+202505002,Deniz Erdem,Psikoloji,2,67,67,1,67.0
+202505003,Mehmet Aksoy,Psikoloji,2,45,64,2,56.4
+202505004,Ebru Kara,Psikoloji,2,47,32,5,38.0
+202505005,Eylül Akın,Psikoloji,2,58,60,9,59.2
+202505006,Merve Yıldırım,Psikoloji,2,74,62,5,66.8
+202505007,İbrahim Şahin,Psikoloji,2,81,95,2,89.4
+202505008,Ebru Demir,Psikoloji,2,81,71,4,75.0
+202505009,Nazlı Ünal,Psikoloji,2,28,42,5,36.4
+202505010,Eren Özkan,Psikoloji,2,39,34,5,36.0
+202505011,Umut Şimşek,Psikoloji,2,65,79,4,73.4
+202505012,Berk Aslan,Psikoloji,2,78,69,1,72.6
+202505013,Elif Arslan,Psikoloji,2,62,74,1,69.2
+202505014,Tolga Tekin,Psikoloji,2,35,43,16,39.8
+202505015,Furkan Öztürk,Psikoloji,2,39,46,9,43.2
+202505016,Elif Koç,Psikoloji,2,74,77,6,75.8
+202505017,Hüseyin Özdemir,Psikoloji,2,35,29,13,31.4
+202505018,Seda Kara,Psikoloji,2,63,74,5,69.6
+202505019,Büşra Koç,Psikoloji,2,81,86,0,84.0
+202505020,Esra Kara,Psikoloji,2,33,37,13,35.4
+202505021,İbrahim Şimşek,Psikoloji,2,55,59,2,57.4
+202506001,Nazlı Keskin,İktisat,2,73,70,3,71.2
+202506002,Ece Sarı,İktisat,2,60,60,6,60.0
+202506003,Eren Bozkurt,İktisat,2,47,62,8,56.0
+202506004,Simge Demir,İktisat,2,58,59,11,58.6
+202506005,Hasan Kaya,İktisat,2,35,39,9,37.4
+202506006,Mert Öztürk,İktisat,2,77,53,7,62.6
+202506007,Seda Bayram,İktisat,2,71,62,5,65.6
+202506008,Deniz Avcı,İktisat,2,65,59,2,61.4
+202506009,Nazlı Yıldız,İktisat,2,59,61,6,60.2
+202506010,Eylül Doğan,İktisat,2,72,74,3,73.2
+202506011,Simge Kurt,İktisat,2,100,100,1,100.0
+202506012,Yağmur Kaya,İktisat,2,58,63,6,61.0
+202506013,Can Bayram,İktisat,2,85,79,4,81.4
+202506014,Emir Aslan,İktisat,2,70,46,11,55.6
+202506015,Pelin Özdemir,İktisat,2,40,45,7,43.0
+202506016,Oğuz Keskin,İktisat,2,34,41,7,38.2
+202506017,Duygu Güler,İktisat,2,73,58,7,64.0
+202506018,Yağmur Korkmaz,İktisat,2,61,49,5,53.8
+202601001,Sena Şimşek,Bilgisayar Mühendisliği,1,76,76,1,76.0
+202601002,Zehra Şahin,Bilgisayar Mühendisliği,1,78,62,2,68.4
+202601003,Mehmet Sarı,Bilgisayar Mühendisliği,1,66,69,2,67.8
+202601004,Serkan Şimşek,Bilgisayar Mühendisliği,1,83,63,3,71.0
+202601005,Onur Kaplan,Bilgisayar Mühendisliği,1,88,80,0,83.2
+202601006,Baran Özkan,Bilgisayar Mühendisliği,1,47,50,8,48.8
+202601007,Emir Yılmaz,Bilgisayar Mühendisliği,1,30,17,7,22.2
+202601008,Duygu Aslan,Bilgisayar Mühendisliği,1,97,96,2,96.4
+202601009,Tuğba Güneş,Bilgisayar Mühendisliği,1,27,18,7,21.6
+202601010,Hüseyin Doğan,Bilgisayar Mühendisliği,1,46,67,3,58.6
+202601011,Burak Kaya,Bilgisayar Mühendisliği,1,53,62,4,58.4
+202601012,Arda Kaplan,Bilgisayar Mühendisliği,1,65,60,4,62.0
+202601013,Ahmet Bozkurt,Bilgisayar Mühendisliği,1,59,70,5,65.6
+202601014,Pelin Öztürk,Bilgisayar Mühendisliği,1,63,0,5,25.2
+202601015,Ebru Kurt,Bilgisayar Mühendisliği,1,57,74,5,67.2
+202601016,Nazlı Güler,Bilgisayar Mühendisliği,1,35,34,9,34.4
+202601017,Buse Yıldırım,Bilgisayar Mühendisliği,1,55,72,5,65.2
+202601018,Melis Öztürk,Bilgisayar Mühendisliği,1,72,65,3,67.8
+202601019,Hande Avcı,Bilgisayar Mühendisliği,1,60,79,5,71.4
+202601020,Ceren Kaplan,Bilgisayar Mühendisliği,1,52,41,4,45.4
+202601021,Büşra Tekin,Bilgisayar Mühendisliği,1,93,83,1,87.0
+202601022,Kaan Taş,Bilgisayar Mühendisliği,1,50,41,6,44.6
+202601023,Ahmet Kurt,Bilgisayar Mühendisliği,1,42,54,8,49.2
+202601024,Kaan Akın,Bilgisayar Mühendisliği,1,81,65,2,71.4
+202601025,Sena Uçar,Bilgisayar Mühendisliği,1,59,67,3,63.8
+202601026,Simge Taş,Bilgisayar Mühendisliği,1,61,61,1,61.0
+202601027,Umut Bayram,Bilgisayar Mühendisliği,1,42,60,7,52.8
+202601028,Mert Yıldız,Bilgisayar Mühendisliği,1,85,83,1,83.8
+202601029,Mehmet Sarı,Bilgisayar Mühendisliği,1,80,80,2,80.0
+202601030,Fatma Demir,Bilgisayar Mühendisliği,1,66,83,0,76.2
+202601031,Hasan Doğan,Bilgisayar Mühendisliği,1,76,68,3,71.2
+202601032,Ayşe Avcı,Bilgisayar Mühendisliği,1,48,59,7,54.6
+202601033,Furkan Korkmaz,Bilgisayar Mühendisliği,1,60,79,4,71.4
+202601034,Onur Ünal,Bilgisayar Mühendisliği,1,0,5,5,3.0
+202601035,Zeynep Erdoğan,Bilgisayar Mühendisliği,1,58,70,3,65.2
+202601036,Mehmet Akın,Bilgisayar Mühendisliği,1,34,71,7,56.2
+202601037,Sena Aslan,Bilgisayar Mühendisliği,1,71,70,2,70.4
+202601038,Nazlı Arslan,Bilgisayar Mühendisliği,1,58,80,1,71.2
+202601039,Gizem Erdem,Bilgisayar Mühendisliği,1,44,49,5,47.0
+202602001,Emir Öztürk,Elektrik-Elektronik Mühendisliği,1,81,70,0,74.4
+202602002,Furkan Demir,Elektrik-Elektronik Mühendisliği,1,62,64,5,63.2
+202602003,Melis Korkmaz,Elektrik-Elektronik Mühendisliği,1,50,40,1,44.0
+202602004,Simge Çetin,Elektrik-Elektronik Mühendisliği,1,67,55,3,59.8
+202602005,Pelin Bulut,Elektrik-Elektronik Mühendisliği,1,27,56,5,44.4
+202602006,Eylül Polat,Elektrik-Elektronik Mühendisliği,1,18,22,12,20.4
+202602007,Merve Öztürk,Elektrik-Elektronik Mühendisliği,1,46,29,15,35.8
+202602008,Deniz Şahin,Elektrik-Elektronik Mühendisliği,1,48,63,5,57.0
+202602009,Ayşe Doğan,Elektrik-Elektronik Mühendisliği,1,44,64,5,56.0
+202602010,Kaan Güler,Elektrik-Elektronik Mühendisliği,1,62,59,1,60.2
+202602011,Ece Keskin,Elektrik-Elektronik Mühendisliği,1,86,71,3,77.0
+202602012,Emre Aslan,Elektrik-Elektronik Mühendisliği,1,81,97,0,90.6
+202602013,Mehmet Özkan,Elektrik-Elektronik Mühendisliği,1,19,28,14,24.4
+202602014,Fatma Aydın,Elektrik-Elektronik Mühendisliği,1,65,50,2,56.0
+202602015,Elif Çelik,Elektrik-Elektronik Mühendisliği,1,51,59,7,55.8
+202602016,Emir Güneş,Elektrik-Elektronik Mühendisliği,1,53,51,4,51.8
+202602017,Melis Güneş,Elektrik-Elektronik Mühendisliği,1,65,99,1,85.4
+202602018,Sena Bulut,Elektrik-Elektronik Mühendisliği,1,47,68,6,59.6
+202602019,Hande Öztürk,Elektrik-Elektronik Mühendisliği,1,59,62,4,60.8
+202602020,Ceren Uçar,Elektrik-Elektronik Mühendisliği,1,57,46,3,50.4
+202602021,Şeyma Aydın,Elektrik-Elektronik Mühendisliği,1,55,50,2,52.0
+202602022,Cem Öztürk,Elektrik-Elektronik Mühendisliği,1,55,53,9,53.8
+202602023,Nazlı Tekin,Elektrik-Elektronik Mühendisliği,1,36,45,4,41.4
+202602024,Eren Şahin,Elektrik-Elektronik Mühendisliği,1,66,49,18,55.8
+202602025,Efe Aslan,Elektrik-Elektronik Mühendisliği,1,74,84,2,80.0
+202602026,Emir Aydın,Elektrik-Elektronik Mühendisliği,1,43,42,2,42.4
+202602027,Gamze Aksoy,Elektrik-Elektronik Mühendisliği,1,66,84,2,76.8
+202602028,Emre Yıldız,Elektrik-Elektronik Mühendisliği,1,55,71,4,64.6
+202602029,Cem Özkan,Elektrik-Elektronik Mühendisliği,1,95,100,0,98.0
+202602030,İbrahim Doğan,Elektrik-Elektronik Mühendisliği,1,73,49,2,58.6
+202603001,Melis Arslan,Endüstri Mühendisliği,1,48,40,2,43.2
+202603002,Mehmet Aydın,Endüstri Mühendisliği,1,65,67,2,66.2
+202603003,Ceren Bulut,Endüstri Mühendisliği,1,42,51,5,47.4
+202603004,İrem Koç,Endüstri Mühendisliği,1,73,79,2,76.6
+202603005,Umut Güneş,Endüstri Mühendisliği,1,86,87,3,86.6
+202603006,Yağmur Akın,Endüstri Mühendisliği,1,64,69,3,67.0
+202603007,Emre Çelik,Endüstri Mühendisliği,1,59,88,2,76.4
+202603008,Baran Taş,Endüstri Mühendisliği,1,36,67,4,54.6
+202603009,Efe Kaplan,Endüstri Mühendisliği,1,30,36,7,33.6
+202603010,Selim Akın,Endüstri Mühendisliği,1,48,45,6,46.2
+202603011,Gamze Arslan,Endüstri Mühendisliği,1,61,76,6,70.0
+202603012,Arda Bozkurt,Endüstri Mühendisliği,1,49,68,7,60.4
+202603013,Simge Tekin,Endüstri Mühendisliği,1,61,69,2,65.8
+202603014,Pelin Öztürk,Endüstri Mühendisliği,1,8,28,17,20.0
+202603015,Ahmet Güler,Endüstri Mühendisliği,1,47,79,4,66.2
+202603016,Ece Özkan,Endüstri Mühendisliği,1,58,61,8,59.8
+202603017,Umut Tekin,Endüstri Mühendisliği,1,47,30,9,36.8
+202603018,Ali Keskin,Endüstri Mühendisliği,1,62,80,2,72.8
+202603019,Kerem Kaplan,Endüstri Mühendisliği,1,68,72,2,70.4
+202603020,Mustafa Keskin,Endüstri Mühendisliği,1,74,65,0,68.6
+202603021,Berk Yıldırım,Endüstri Mühendisliği,1,83,81,5,81.8
+202604001,Şeyma Demir,İşletme,1,35,52,6,45.2
+202604002,Tolga Çetin,İşletme,1,49,65,6,58.6
+202604003,Emir Bulut,İşletme,1,30,17,11,22.2
+202604004,İbrahim Taş,İşletme,1,79,52,9,62.8
+202604005,Kaan Kaya,İşletme,1,74,0,0,29.6
+202604006,Ali Kılıç,İşletme,1,61,75,1,69.4
+202604007,Pelin Erdem,İşletme,1,67,88,2,79.6
+202604008,Merve Çetin,İşletme,1,76,58,7,65.2
+202604009,Efe Erdoğan,İşletme,1,85,93,1,89.8
+202604010,Hüseyin Kaplan,İşletme,1,51,64,5,58.8
+202604011,Furkan Güneş,İşletme,1,68,47,5,55.4
+202604012,Ali Yılmaz,İşletme,1,64,72,3,68.8
+202604013,Ebru Erdoğan,İşletme,1,43,60,4,53.2
+202604014,Deniz Şahin,İşletme,1,48,57,9,53.4
+202604015,Zeynep Bozkurt,İşletme,1,70,70,10,70.0
+202604016,Emre Bayram,İşletme,1,54,55,1,54.6
+202604017,Emir Özkan,İşletme,1,74,69,8,71.0
+202604018,Ebru Şahin,İşletme,1,56,62,8,59.6
+202604019,Burak Öztürk,İşletme,1,62,72,7,68.0
+202604020,Ayşe Taş,İşletme,1,39,45,7,42.6
+202604021,Ebru Keskin,İşletme,1,77,57,4,65.0
+202604022,Derya Çetin,İşletme,1,55,38,7,44.8
+202604023,Selim Özkan,İşletme,1,51,67,3,60.6
+202604024,Hasan Kaplan,İşletme,1,70,88,3,80.8
+202604025,Şeyma Öztürk,İşletme,1,39,29,12,33.0
+202604026,Berk Şimşek,İşletme,1,65,73,6,69.8
+202604027,Derya Kılıç,İşletme,1,71,81,5,77.0
+202604028,Tuğba Çetin,İşletme,1,68,77,5,73.4
+202604029,Derya Yılmaz,İşletme,1,63,70,4,67.2
+202604030,Melis Koç,İşletme,1,66,52,4,57.6
+202604031,Simge Tekin,İşletme,1,62,50,5,54.8
+202604032,Zeynep Taş,İşletme,1,70,58,7,62.8
+202604033,Emre Arslan,İşletme,1,55,63,3,59.8
+202604034,Sena Avcı,İşletme,1,53,49,4,50.6
+202604035,Pelin Özdemir,İşletme,1,73,0,2,29.2
+202604036,Serkan Güneş,İşletme,1,84,70,1,75.6
+202604037,Emre Şahin,İşletme,1,66,57,5,60.6
+202604038,Deniz Çelik,İşletme,1,81,83,2,82.2
+202604039,Fatma Bozkurt,İşletme,1,30,34,15,32.4
+202604040,Berk Avcı,İşletme,1,65,82,0,75.2
+202604041,Simge Güneş,İşletme,1,76,81,1,79.0
+202605001,Yusuf Şimşek,Psikoloji,1,44,43,15,43.4
+202605002,Gizem Turan,Psikoloji,1,61,88,1,77.2
+202605003,Ömer Sarı,Psikoloji,1,46,20,3,30.4
+202605004,Kaan Kurt,Psikoloji,1,70,59,3,63.4
+202605005,Fatma Bozkurt,Psikoloji,1,48,45,1,46.2
+202605006,Hüseyin Kaya,Psikoloji,1,43,44,3,43.6
+202605007,Yağmur Avcı,Psikoloji,1,61,65,2,63.4
+202605008,Kaan Turan,Psikoloji,1,28,13,16,19.0
+202605009,Ceren Aydın,Psikoloji,1,80,78,2,78.8
+202605010,Kaan Yıldız,Psikoloji,1,55,75,7,67.0
+202605011,Mert Demir,Psikoloji,1,62,60,3,60.8
+202605012,Seda Yıldız,Psikoloji,1,51,62,6,57.6
+202605013,Mustafa Özdemir,Psikoloji,1,57,64,7,61.2
+202605014,Nazlı Keskin,Psikoloji,1,63,79,3,72.6
+202605015,Oğuz Aslan,Psikoloji,1,61,72,3,67.6
+202605016,Cem Güler,Psikoloji,1,56,84,3,72.8
+202605017,Melis Çetin,Psikoloji,1,68,67,1,67.4
+202605018,Furkan Kılıç,Psikoloji,1,51,40,9,44.4
+202605019,Merve Tekin,Psikoloji,1,48,68,3,60.0
+202605020,Tolga Çetin,Psikoloji,1,96,84,2,88.8
+202605021,Tolga Kara,Psikoloji,1,45,34,5,38.4
+202605022,Selim Koç,Psikoloji,1,71,72,4,71.6
+202605023,İrem Erdem,Psikoloji,1,70,52,1,59.2
+202605024,Onur Turan,Psikoloji,1,38,50,10,45.2
+202605025,Selin Uçar,Psikoloji,1,63,52,7,56.4
+202606001,Gamze Kara,İktisat,1,59,41,14,48.2
+202606002,Tuğba Aydın,İktisat,1,84,74,4,78.0
+202606003,Duygu Turan,İktisat,1,51,51,4,51.0
+202606004,Burak Şimşek,İktisat,1,37,32,14,34.0
+202606005,Tuğba Öztürk,İktisat,1,34,25,12,28.6
+202606006,İbrahim Kara,İktisat,1,53,46,5,48.8
+202606007,Simge Erdem,İktisat,1,32,42,5,38.0
+202606008,Burak Kurt,İktisat,1,42,43,1,42.6
+202606009,Oğuz Sarı,İktisat,1,44,26,13,33.2
+202606010,Hüseyin Uçar,İktisat,1,62,59,4,60.2
+202606011,Deniz Kara,İktisat,1,62,56,1,58.4
+202606012,Tuğba Bulut,İktisat,1,73,53,3,61.0
+202606013,Deniz Ünal,İktisat,1,46,53,4,50.2
+202606014,Ebru Keskin,İktisat,1,38,39,15,38.6
+202606015,Deniz Erdem,İktisat,1,100,90,0,94.0
+202606016,Baran Doğan,İktisat,1,62,62,4,62.0
+202606017,Efe Kurt,İktisat,1,56,70,4,64.4
+202606018,Ömer Şimşek,İktisat,1,91,99,0,95.8
+202606019,Simge Güneş,İktisat,1,35,36,11,35.6
+202606020,Hasan Korkmaz,İktisat,1,68,67,6,67.4
+202606021,Furkan Doğan,İktisat,1,81,51,3,63.0
+202606022,Esra Arslan,İktisat,1,70,80,3,76.0
+202606023,Kaan Avcı,İktisat,1,27,47,17,39.0
+202606024,Şeyma Taş,İktisat,1,64,79,3,73.0
+202606025,Derya Aslan,İktisat,1,61,83,1,74.2
+202606026,Melis Özdemir,İktisat,1,39,56,7,49.2
+202606027,Tolga Güneş,İktisat,1,25,25,7,25.0
