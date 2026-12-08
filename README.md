@@ -277,9 +277,9 @@ jupyter notebook notebooks/eda.ipynb
 
 ## 👤 Yazar
 
-**[Adın Soyadın]** — Junior Data Analyst
+FerhatAkyuz — Junior Data Analyst
 
-[LinkedIn](https://linkedin.com/in/kullanici-adin) · [GitHub](https://github.com/kullanici-adin) · [E-posta](mailto:ornek@mail.com)
+[LinkedIn](https://linkedin.com/in/Ferhat Akyüz) · [GitHub](https://github.com/FerhatAkyuz) · [E-posta](ferhatakyuz151@icloud.com)
 
 ---
 
