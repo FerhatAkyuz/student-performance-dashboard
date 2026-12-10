@@ -7,9 +7,9 @@
 ![Tests](https://img.shields.io/badge/tests-25%20passed-success)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-## 👋 Merhaba, yolculuğumun ikinci durağına hoş geldin!
+## 👋 Merhaba, yolculuğumun üçüncü durağına hoş geldin!
 
-Veri bilimine adım atalı çok olmadı ve bu proje, bu yolculuktaki **ikinci adımım**. İlk projemde temelleri tanımaya çalışmıştım; bu sefer biraz daha cesur davranıp ham bir veri setinden başlayarak anlamlı sonuçlar çıkarabilen, baştan sona işleyen bir analiz projesi kurmak istedim.
+Veri bilimine adım atalı çok olmadı ve bu proje, bu yolculuktaki **üçüncü adımım**. İlk iki projemde temelleri tanımaya ve gerçek bir veri setinde grupları karşılaştırmaya çalışmıştım; bu sefer biraz daha cesur davranıp ham bir veri setinden başlayarak anlamlı sonuçlar çıkarabilen, baştan sona işleyen bir analiz projesi kurmak istedim.
 
 Bu konuyu seçmemin sebebi basit: Hepimiz bir zamanlar öğrenciydik, vize-final stresini, "bu dönem devamsızlıktan kalır mıyım?" endişesini yaşadık. Bu yüzden verinin anlattığı hikâyeyi gerçekten hissedebileceğim bir konu olsun istedim. Merak ettiğim soru da şuydu: *Bir öğrencinin başarısını asıl ne belirliyor?*
 
@@ -31,7 +31,7 @@ Bir üniversitedeki **600 öğrencinin** vize, final ve devamsızlık verilerini
 
 ## 📌 İçindekiler
 
-- [Yolculuğumun İkinci Durağı](#-merhaba-yolculuğumun-ikinci-durağına-hoş-geldin)
+- [Yolculuğumun Üçüncü Durağı](#-merhaba-yolculuğumun-üçüncü-durağına-hoş-geldin)
 - [Öne Çıkan Bulgular](#-öne-çıkan-bulgular)
 - [Proje Yapısı](#-proje-yapısı)
 - [Veri Seti](#-veri-seti)
